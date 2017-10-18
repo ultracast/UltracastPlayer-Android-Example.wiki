@@ -1,1 +1,1 @@
-Welcome to the UltracastPlayer-Android-Example wiki!
+# Ultracast player library wiki
